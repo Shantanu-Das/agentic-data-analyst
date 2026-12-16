@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+openai>=1.40
+pydantic>=2.5
+python-dotenv>=1.0
+matplotlib>=3.8
+gradio>=4.0
+jupyter>=1.0
+nbconvert>=7.0
+ipykernel>=6.0
